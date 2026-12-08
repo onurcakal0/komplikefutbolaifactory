@@ -1,0 +1,4 @@
+Ses efektleri (Wikimedia Commons, CC0 / kamu malı, atıf gerekmez):
+- whistle.mp3, goal.mp3 (düdük): "218318 splicesound referee-whistle-blow-gymnasium.wav" (CC0)
+- crowd.mp3, goal.mp3 (alkış): "277021 sandermotions applause-2.wav" (CC0)
+bed.mp3: tools/makeAudio.py ile sentezlendi.
