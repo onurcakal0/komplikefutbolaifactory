@@ -58,7 +58,7 @@ export const ManualSchema = z.object({
   /** Eski kayıtlar için kabul edilir, videoda kullanılmaz. */
   hayal_kirikligi: z.unknown().optional(),
   /** Maçın rakamları bölümünde sesli okunan analist yorumu. */
-  rakam_yorumu: z.object({ev: z.string().max(400, 'en fazla 400 karakter').optional(), dep: z.string().max(400, 'en fazla 400 karakter').optional()}).optional(),
+  rakam_yorumu: z.object({ev: z.string().optional(), dep: z.string().optional()}).optional(),
   cta: z.string().optional(),
 });
 export type Manual = z.infer<typeof ManualSchema>;
