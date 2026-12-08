@@ -1,0 +1,11 @@
+.env
+node_modules/
+out/
+data/build/
+public/audio/
+data/users.json
+data/owners.json
+.DS_Store
+.claude/
+data/
+*.command
